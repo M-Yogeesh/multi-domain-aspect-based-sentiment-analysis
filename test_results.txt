@@ -1,0 +1,206 @@
+Testing Multi-Domain Aspect-Based Sentiment Analysis Model
+======================================================================
+Comprehensive Aspect-Based Sentiment Analysis Testing
+================================================================================
+
+Test Case 1:
+Text: 'The teaching style is great, but the grading is harsh.'
+  Aspect: 'teaching style'
+  Expected: Positive
+  Predicted: Negative
+  Status: INCORRECT
+  Aspect: 'grading'
+  Expected: Negative
+  Predicted: Negative
+  Status: CORRECT
+
+Test Case 2:
+Text: 'The professor is excellent but the assignments are terrible.'
+  Aspect: 'professor'
+  Expected: Positive
+  Predicted: Positive
+  Status: CORRECT
+  Aspect: 'assignments'
+  Expected: Negative
+  Predicted: Negative
+  Status: CORRECT
+
+Test Case 3:
+Text: 'The course material is comprehensive and the feedback is helpful.'
+  Aspect: 'course material'
+  Expected: Positive
+  Predicted: Positive
+  Status: CORRECT
+  Aspect: 'feedback'
+  Expected: Positive
+  Predicted: Positive
+  Status: CORRECT
+
+Test Case 4:
+Text: 'The lectures are boring and the grading is unfair.'
+  Aspect: 'lectures'
+  Expected: Negative
+  Predicted: Negative
+  Status: CORRECT
+  Aspect: 'grading'
+  Expected: Negative
+  Predicted: Negative
+  Status: CORRECT
+
+Test Case 5:
+Text: 'The teaching style is okay, but the course material is excellent.'
+  Aspect: 'teaching style'
+  Expected: Neutral
+  Predicted: Positive
+  Status: INCORRECT
+  Aspect: 'course material'
+  Expected: Positive
+  Predicted: Negative
+  Status: INCORRECT
+
+Test Case 6:
+Text: 'The professor is amazing.'
+  Aspect: 'professor'
+  Expected: Positive
+  Predicted: Positive
+  Status: CORRECT
+
+Test Case 7:
+Text: 'The assignments are too difficult.'
+  Aspect: 'assignments'
+  Expected: Negative
+  Predicted: Negative
+  Status: CORRECT
+
+Test Case 8:
+Text: 'The course material is adequate.'
+  Aspect: 'course material'
+  Expected: Neutral
+  Predicted: Neutral
+  Status: CORRECT
+
+Test Case 9:
+Text: 'While the teaching style is engaging, the grading system is confusing, and the assignments are challenging.'
+  Aspect: 'teaching style'
+  Expected: Positive
+  Predicted: Negative
+  Status: INCORRECT
+  Aspect: 'grading'
+  Expected: Negative
+  Predicted: Negative
+  Status: CORRECT
+  Aspect: 'assignments'
+  Expected: Neutral
+  Predicted: Negative
+  Status: INCORRECT
+
+Test Case 10:
+Text: 'The instructor's method is clear but the homework is excessive.'
+  Aspect: 'teaching method'
+  Expected: Positive
+  Predicted: Positive
+  Status: CORRECT
+  Aspect: 'homework'
+  Expected: Negative
+  Predicted: Negative
+  Status: CORRECT
+
+Test Case 11:
+Text: 'The earnings report shows strong growth but the market volatility is concerning.'
+  Aspect: 'earnings'
+  Expected: Positive
+  Predicted: Positive
+  Status: CORRECT
+  Aspect: 'market volatility'
+  Expected: Negative
+  Predicted: Negative
+  Status: CORRECT
+
+Test Case 12:
+Text: 'The user interface is intuitive but the performance is slow.'
+  Aspect: 'user interface'
+  Expected: Positive
+  Predicted: Positive
+  Status: CORRECT
+  Aspect: 'performance'
+  Expected: Negative
+  Predicted: Negative
+  Status: CORRECT
+
+Test Case 13:
+Text: 'The treatment is effective but the side effects are severe.'
+  Aspect: 'treatment'
+  Expected: Positive
+  Predicted: Negative
+  Status: INCORRECT
+  Aspect: 'side effects'
+  Expected: Negative
+  Predicted: Negative
+  Status: CORRECT
+
+Test Case 14:
+Text: 'The product quality is excellent but the customer service is poor.'
+  Aspect: 'product quality'
+  Expected: Positive
+  Predicted: Negative
+  Status: INCORRECT
+  Aspect: 'customer service'
+  Expected: Negative
+  Predicted: Negative
+  Status: CORRECT
+
+Test Case 15:
+Text: 'The teaching style is not good, but the grading is fair.'
+  Aspect: 'teaching style'
+  Expected: Negative
+  Predicted: Negative
+  Status: CORRECT
+  Aspect: 'grading'
+  Expected: Positive
+  Predicted: Negative
+  Status: INCORRECT
+
+Test Case 16:
+Text: 'The course material is better than expected, but the professor is worse than previous ones.'
+  Aspect: 'course material'
+  Expected: Positive
+  Predicted: Positive
+  Status: CORRECT
+  Aspect: 'professor'
+  Expected: Negative
+  Predicted: Negative
+  Status: CORRECT
+
+Test Case 17:
+Text: 'The teaching style is different from what I expected.'
+  Aspect: 'teaching style'
+  Expected: Neutral
+  Predicted: Negative
+  Status: INCORRECT
+
+Test Case 18:
+Text: 'The professor's teaching style is engaging and interactive, the course material is comprehensive and well-organized, but the grading system is confusing and the assignments are too numerous.'
+  Aspect: 'teaching style'
+  Expected: Positive
+  Predicted: Positive
+  Status: CORRECT
+  Aspect: 'course material'
+  Expected: Positive
+  Predicted: Negative
+  Status: INCORRECT
+  Aspect: 'grading'
+  Expected: Negative
+  Predicted: Negative
+  Status: CORRECT
+  Aspect: 'assignments'
+  Expected: Negative
+  Predicted: Negative
+  Status: CORRECT
+
+================================================================================
+Test Summary:
+Total Tests: 35
+Passed: 25
+Failed: 10
+Accuracy: 71.4%
+Some tests failed. Model needs improvement.
